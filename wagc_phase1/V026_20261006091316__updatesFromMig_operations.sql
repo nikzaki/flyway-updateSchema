@@ -1,0 +1,2 @@
+ALTER TABLE gs_league_season_prize ADD COLUMN  allocated_manually char(1) NOT NULL DEFAULT 'N' CHECK ( allocated_manually IN ('Y', 'N') );  
+ALTER TABLE gs_competition_stream ADD COLUMN display_sequence smallint default 0 not null;
